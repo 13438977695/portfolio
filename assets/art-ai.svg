@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="从有图有真相到这是AI吗">
+  <defs>
+    <radialGradient id="g" cx="22%" cy="8%" r="90%">
+      <stop offset="0%" stop-color="#1b2030"/><stop offset="100%" stop-color="#0c0e12"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#g)"/>
+  <rect x="0" y="0" width="400" height="4" fill="#d7ff3d" opacity=".8"/>
+  <text x="44" y="86" font-family="Space Grotesk,Arial,sans-serif" font-size="13" letter-spacing="3" fill="#d7ff3d">FACT · AI</text>
+  <line x1="44" y1="108" x2="120" y2="108" stroke="#d7ff3d" stroke-width="2"/>
+  <text x="44" y="210" font-family="PingFang SC,Microsoft YaHei,Space Grotesk,sans-serif" font-size="42" font-weight="700" fill="#f2f1ec" letter-spacing="-1">从「有图有真相」</text><text x="44" y="272" font-family="PingFang SC,Microsoft YaHei,Space Grotesk,sans-serif" font-size="42" font-weight="700" fill="#f2f1ec" letter-spacing="-1">到「这是 AI 吗」</text>
+  <text x="44" y="452" font-family="Space Grotesk,Arial,sans-serif" font-size="12" letter-spacing="2" fill="#8b8a90">LONGFORM · 长文</text>
+  <text x="356" y="452" font-family="Space Grotesk,Arial,sans-serif" font-size="40" font-weight="700" fill="#d7ff3d" opacity=".12" text-anchor="end">01</text>
+</svg>
