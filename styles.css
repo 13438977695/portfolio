@@ -16,7 +16,7 @@ html{scroll-behavior:smooth;overflow-x:hidden;scroll-padding-top:80px}
 body{
   background:var(--bg);
   color:var(--ink);
-  font-family:"Space Grotesk","Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
   letter-spacing:0;
   line-height:1.5;
   -webkit-font-smoothing:antialiased;
@@ -134,7 +134,7 @@ h1 .accent{color:var(--accent);text-shadow:0 0 44px rgba(215,255,61,.32)}
 .tbd{font-style:normal;display:inline-block;font-size:.86em;color:var(--muted);
   border:1px dashed rgba(255,255,255,.28);border-radius:5px;padding:1px 7px;
   background:rgba(255,255,255,.03);letter-spacing:.02em;white-space:nowrap}
-.fill{position:relative;border:1px dashed rgba(255,255,255,.2);border-radius:12px;
+.fill{position:relative;border:1px solid rgba(255,255,255,.14);border-radius:12px;
   padding:16px 18px;background:rgba(255,255,255,.022)}
 .fill-tag{display:inline-block;font-size:11px;letter-spacing:.1em;color:var(--accent);
   border:1px solid rgba(215,255,61,.35);background:rgba(215,255,61,.07);

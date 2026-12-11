@@ -11,7 +11,7 @@
     { num: "02", cat: "校园", kind: "系列 · 11 张", title: "雨后为什么总出现雷霆大蜗牛",
       href: "#campus", cover: "assets/rail/r02.jpg", note: "港城莞怪谈 · 校园观察" },
     { num: "03", cat: "小红书", kind: "账号与笔记", title: "好奇研究所的爆款选题",
-      href: "#xhs", cover: "assets/rail/r03.jpg", note: "354 粉丝 · 1.3 万获赞与收藏" },
+      href: "#xhs", cover: "assets/xhs/c01.jpg", note: "393 粉丝 · 1.6 万获赞与收藏" },
     { num: "04", cat: "视觉", kind: "系列 · 10 张", title: "复古波普版画风里的港城莞",
       href: "#visual", cover: "assets/rail/r04.jpg", note: "scene-to-art-lab · 10 张" },
     { num: "05", cat: "文章", kind: "长文 · 7700 字", title: "从「有图有真相」到「这是 AI 吗」",
