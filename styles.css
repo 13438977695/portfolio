@@ -75,10 +75,14 @@ button{font:inherit;color:inherit}
   box-shadow:0 0 10px var(--accent);flex:none}
 .hero-main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,.75fr);
   gap:clamp(36px,5vw,84px);align-items:end;margin-top:34px}
-.hero-side{border-left:2px solid rgba(215,255,61,.55);padding-left:clamp(20px,2.4vw,34px);
-  padding-bottom:6px}
-.hero-side-label{display:block;font-size:12px;font-weight:600;letter-spacing:.32em;
-  color:var(--accent);margin-bottom:18px}
+.hero-side{padding-bottom:6px;position:relative}
+.hero-side::before{content:"";position:absolute;inset:-40px -30px auto auto;width:340px;height:340px;
+  border-radius:50%;background:radial-gradient(circle,rgba(215,255,61,.10),transparent 65%);
+  pointer-events:none}
+.hero-side-label{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:600;
+  letter-spacing:.32em;color:var(--accent);margin-bottom:18px}
+.hero-side-label::before{content:"";width:30px;height:2px;border-radius:2px;background:var(--accent);
+  box-shadow:0 0 12px rgba(215,255,61,.7)}
 h1{font-size:clamp(44px,8.8vw,110px);line-height:.98;font-weight:600;letter-spacing:-.02em}
 h1 .thin{color:var(--muted);font-weight:500}
 h1 .accent{color:var(--accent);text-shadow:0 0 44px rgba(215,255,61,.32)}
