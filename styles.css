@@ -73,13 +73,21 @@ button{font:inherit;color:inherit}
   background:var(--glass);backdrop-filter:blur(12px);max-width:100%}
 .eyebrow .pulse{width:7px;height:7px;border-radius:50%;background:var(--accent);
   box-shadow:0 0 10px var(--accent);flex:none}
-.hero-copy{margin-top:34px}
+.hero-main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,.75fr);
+  gap:clamp(36px,5vw,84px);align-items:end;margin-top:34px}
+.hero-side{border-left:2px solid rgba(215,255,61,.55);padding-left:clamp(20px,2.4vw,34px);
+  padding-bottom:6px}
+.hero-side-label{display:block;font-size:12px;font-weight:600;letter-spacing:.32em;
+  color:var(--accent);margin-bottom:18px}
 h1{font-size:clamp(44px,8.8vw,110px);line-height:.98;font-weight:600;letter-spacing:-.02em}
 h1 .thin{color:var(--muted);font-weight:500}
 h1 .accent{color:var(--accent);text-shadow:0 0 44px rgba(215,255,61,.32)}
-.sub{margin-top:26px;color:var(--muted);font-size:18px;line-height:1.65;max-width:56ch}
+.sub{color:#c7c6cd;font-size:clamp(20px,1.55vw,24px);line-height:1.78;font-weight:400}
+.sub strong{color:#fff;font-weight:600}
+.sub strong.hl{color:var(--accent)}
+.nw{white-space:nowrap}
 
-.hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:34px}
 .magic-btn{display:inline-flex;align-items:center;gap:12px;position:relative;
   padding:18px 34px;border-radius:999px;background:#fff;color:#0a0b0e;font-weight:600;
   font-size:16px;overflow:hidden;isolation:isolate;transition:transform .2s ease}
@@ -105,9 +113,9 @@ h1 .accent{color:var(--accent);text-shadow:0 0 44px rgba(215,255,61,.32)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(215,255,61,.22)}
 .btn-primary:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
-.meta{display:flex;gap:16px;margin-top:46px;flex-wrap:wrap}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:52px}
 .mcard{background:var(--glass);border:1px solid var(--line);border-radius:14px;
-  padding:18px 22px;min-width:158px;backdrop-filter:blur(12px)}
+  padding:18px 22px;backdrop-filter:blur(12px)}
 .mcard b{font-size:22px;font-weight:600;display:block;letter-spacing:-.01em}
 .mcard span{color:var(--muted);font-size:12.5px;display:block;margin-top:3px}
 
@@ -387,6 +395,8 @@ body.lb-open{overflow:hidden}
   .rail{--card-w:clamp(195px,31vw,248px)}
   .about-grid{grid-template-columns:1fr;gap:24px}
   .hero{padding-top:48px}
+  .hero-main{grid-template-columns:1fr;gap:34px;align-items:start}
+  .hero-side{max-width:640px}
   .xhs-grid{grid-template-columns:1fr;gap:38px}
   .phone{max-width:340px}
   .section{padding-top:52px;padding-bottom:52px}
@@ -408,15 +418,15 @@ body.lb-open{overflow:hidden}
 @media (max-width:640px){
   .wrap{padding-left:20px;padding-right:20px}
   h1{font-size:clamp(36px,10.4vw,56px);line-height:1.02}
-  .sub{font-size:16px}
+  .sub{font-size:18px;line-height:1.72}
   .eyebrow{font-size:11.5px;padding:7px 13px;letter-spacing:.02em}
   .rail{--card-w:clamp(148px,50vw,200px);height:calc(var(--card-w) * 1.25 + 205px);
     perspective-origin:50% 45%;margin-top:22px}
   .card .body{padding:13px 14px 16px}
   .card h3{font-size:13.5px}
   .card p{font-size:11px}
-  .meta{gap:10px}
-  .mcard{min-width:calc(50% - 5px);padding:14px 16px;flex:1 1 calc(50% - 5px)}
+  .meta{gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mcard{padding:14px 16px}
   .mcard b{font-size:18px}
   .mcard span{font-size:11.5px}
   .sec-head h2{font-size:19px}
